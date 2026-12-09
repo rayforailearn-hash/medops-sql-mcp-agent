@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="MedOps SQL MCP Agent — Healthcare Operations Text-to-SQL AI Agent">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06111D" />
+      <stop offset="50%" stop-color="#0B192C" />
+      <stop offset="100%" stop-color="#081324" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.48" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.48" />
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#12233B" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0B1628" stop-opacity="0.95" />
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.15" />
+    </pattern>
+    <clipPath id="outerClip">
+      <rect x="0" y="0" width="1280" height="640" rx="22" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#outerClip)">
+    <rect x="0" y="0" width="1280" height="640" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1280" height="640" fill="url(#dotGrid)" />
+    <ellipse cx="220" cy="110" rx="360" ry="220" fill="url(#glowTeal)" />
+    <ellipse cx="1040" cy="490" rx="380" ry="240" fill="url(#glowBlue)" />
+    <rect x="1.5" y="1.5" width="1277" height="637" rx="21" fill="none" stroke="url(#frameGrad)" stroke-width="2" />
+
+    <!-- Header pills -->
+    <g transform="translate(64, 52)">
+      <rect x="0" y="0" width="292" height="32" rx="16" fill="#0B262B" stroke="#2DD4BF" stroke-opacity="0.5" stroke-width="1" />
+      <circle cx="18" cy="16" r="4.5" fill="#2DD4BF" />
+      <text x="34" y="20.5" fill="#5EEAD4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">HEALTHCARE AI · MCP + LANGGRAPH</text>
+    </g>
+
+    <g transform="translate(830, 52)">
+      <rect x="0" y="0" width="386" height="32" rx="16" fill="#0C1B30" stroke="#334155" stroke-width="1" />
+      <text x="193" y="20.5" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="12" font-weight="500">LangGraph · FastMCP · sqlglot AST · FastAPI SSE</text>
+    </g>
+
+    <!-- Main title -->
+    <text x="64" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2">
+      <tspan fill="#F8FAFC">MedOps </tspan><tspan fill="url(#titleGrad)">SQL MCP Agent</tspan>
+    </text>
+    <text x="64" y="188" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="20">
+      Self-Correcting Healthcare &amp; Medical Device Analytics with AST Read-Only Sandbox &amp; PII Compliance
+    </text>
+    <line x1="64" y1="220" x2="1216" y2="220" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Card 1: MCP Progressive Schema -->
+    <g transform="translate(64, 254)">
+      <rect x="0" y="0" width="256" height="196" rx="16" fill="url(#cardBg)" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1.2" />
+      <rect x="0" y="0" width="256" height="4" rx="2" fill="#2DD4BF" />
+      <rect x="22" y="24" width="42" height="42" rx="11" fill="#0A292E" stroke="#2DD4BF" stroke-opacity="0.5" />
+      <ellipse cx="43" cy="39" rx="10" ry="4" fill="none" stroke="#2DD4BF" stroke-width="2" />
+      <path d="M33 39 V51 C33 53.5 37.5 55 43 55 C48.5 55 53 53.5 53 51 V39" fill="none" stroke="#2DD4BF" stroke-width="2" />
+      <text x="234" y="42" text-anchor="end" fill="#2DD4BF" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">MCP TOOLS</text>
+      <text x="22" y="102" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="20" font-weight="700">MCP Data Gateway</text>
+      <text x="22" y="128" fill="#5EEAD4" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="600">Progressive Disclosure</text>
+      <text x="22" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">list_tables, describe_table</text>
+      <text x="22" y="174" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">&amp; MedOps KPI definitions</text>
+    </g>
+
+    <g transform="translate(328, 352)">
+      <line x1="0" y1="0" x2="26" y2="0" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" />
+      <polyline points="20,-5 27,0 20,5" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Card 2: LangGraph Self-Correction -->
+    <g transform="translate(362, 254)">
+      <rect x="0" y="0" width="256" height="196" rx="16" fill="url(#cardBg)" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2" />
+      <rect x="0" y="0" width="256" height="4" rx="2" fill="#38BDF8" />
+      <rect x="22" y="24" width="42" height="42" rx="11" fill="#0B2239" stroke="#38BDF8" stroke-opacity="0.5" />
+      <path d="M51 42 A8.5 8.5 0 1 0 49 51" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" />
+      <polyline points="49,36 52,42 46,43" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="234" y="42" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">LANGGRAPH</text>
+      <text x="22" y="102" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="20" font-weight="700">Self-Correcting SQL</text>
+      <text x="22" y="128" fill="#7DD3FC" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="600">StateGraph + Checkpointer</text>
+      <text x="22" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">Auto-fixes SQLite errors up to</text>
+      <text x="22" y="174" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">3x; short-circuits attacks</text>
+    </g>
+
+    <g transform="translate(626, 352)">
+      <line x1="0" y1="0" x2="26" y2="0" stroke="#818CF8" stroke-width="2.2" stroke-linecap="round" />
+      <polyline points="20,-5 27,0 20,5" fill="none" stroke="#818CF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Card 3: AST Sandbox & PII Guard -->
+    <g transform="translate(660, 254)">
+      <rect x="0" y="0" width="256" height="196" rx="16" fill="url(#cardBg)" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1.2" />
+      <rect x="0" y="0" width="256" height="4" rx="2" fill="#818CF8" />
+      <rect x="22" y="24" width="42" height="42" rx="11" fill="#171C42" stroke="#818CF8" stroke-opacity="0.5" />
+      <path d="M43 33 L53 37 V45 C53 51 48.5 55.5 43 57.5 C37.5 55.5 33 51 33 45 V37 Z" fill="none" stroke="#818CF8" stroke-width="2.1" stroke-linejoin="round" />
+      <polyline points="39,45 42,48 48,42" fill="none" stroke="#C7D2FE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="234" y="42" text-anchor="end" fill="#818CF8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">COMPLIANCE</text>
+      <text x="22" y="102" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="20" font-weight="700">AST &amp; PII Sandbox</text>
+      <text x="22" y="128" fill="#A5B4FC" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="600">sqlglot + HIPAA/PDPA Mask</text>
+      <text x="22" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">Blocks DDL/DML/PRAGMA &amp;</text>
+      <text x="22" y="174" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">auto-redacts patient PII</text>
+    </g>
+
+    <g transform="translate(924, 352)">
+      <line x1="0" y1="0" x2="26" y2="0" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" />
+      <polyline points="20,-5 27,0 20,5" fill="none" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Card 4: FastAPI SSE & Eval -->
+    <g transform="translate(958, 254)">
+      <rect x="0" y="0" width="258" height="196" rx="16" fill="url(#cardBg)" stroke="#34D399" stroke-opacity="0.4" stroke-width="1.2" />
+      <rect x="0" y="0" width="258" height="4" rx="2" fill="#34D399" />
+      <rect x="22" y="24" width="42" height="42" rx="11" fill="#0A2B24" stroke="#34D399" stroke-opacity="0.5" />
+      <rect x="33" y="47" width="4.5" height="8" rx="1.5" fill="#34D399" />
+      <rect x="40.5" y="41" width="4.5" height="14" rx="1.5" fill="#6EE7B7" />
+      <rect x="48" y="35" width="4.5" height="20" rx="1.5" fill="#34D399" />
+      <text x="236" y="42" text-anchor="end" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">STREAM + EVAL</text>
+      <text x="22" y="102" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="20" font-weight="700">SSE UI &amp; EX Eval</text>
+      <text x="22" y="128" fill="#6EE7B7" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="600">Live Trace + Charts</text>
+      <text x="22" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">Real-time SSE console &amp;</text>
+      <text x="22" y="174" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">Execution-Accuracy gate</text>
+    </g>
+
+    <!-- Bottom metric strip -->
+    <g transform="translate(64, 492)">
+      <rect x="0" y="0" width="1152" height="96" rx="16" fill="#091324" fill-opacity="0.94" stroke="#1E293B" stroke-width="1.2" />
+      <text x="144" y="46" text-anchor="middle" fill="#2DD4BF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="32" font-weight="800">100%</text>
+      <text x="144" y="72" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="500">Execution Accuracy (EX)</text>
+      <line x1="288" y1="22" x2="288" y2="74" stroke="#1E293B" />
+
+      <text x="432" y="46" text-anchor="middle" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="32" font-weight="800">100%</text>
+      <text x="432" y="72" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="500">SQL Injection Blocked</text>
+      <line x1="576" y1="22" x2="576" y2="74" stroke="#1E293B" />
+
+      <text x="720" y="46" text-anchor="middle" fill="#A5B4FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="32" font-weight="800">100%</text>
+      <text x="720" y="72" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="500">Patient PII Redacted</text>
+      <line x1="864" y1="22" x2="864" y2="74" stroke="#1E293B" />
+
+      <text x="1008" y="46" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="32" font-weight="800">0-Setup</text>
+      <text x="1008" y="72" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="500">SQLite + Demo &amp; Live LLM</text>
+    </g>
+  </g>
+</svg>
